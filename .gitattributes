@@ -1,0 +1,4 @@
+# Keeps the files byte for byte as the indexes describe them.
+platforms/**/index.json -text
+*.jpg -text
+*.webp -text
